@@ -12,9 +12,9 @@ export default function App(){
 	bad: 0
     })
      const handleVote = (type: VoteType) => {
-    setVotes(prev => ({
-      ...prev,
-      [type]: prev[type] + 1,
+    setVotes(votes => ({
+      ...votes,
+      [type]: votes[type] + 1,
     }));
   };
     const resetVotes = () => {
@@ -33,6 +33,9 @@ export default function App(){
   onReset={resetVotes}
   canReset={true}
 />
+<div style={{ display: 'none' }}>
+  {votes.good + votes.neutral + votes.bad}
+</div>
     </div>
     );
 }
