@@ -5,7 +5,6 @@ import {useState} from 'react';
 import type { Votes, VoteType } from '../types/votes';
 import VoteOptions from "../VoteOptions/VoteOptions";
 import VoteStats from "../VoteStats/VoteStats";
-import { VoteStatsProps } from "../VoteStats/VoteStats";
 import Notification from "../Notification/Notification";
 
 
